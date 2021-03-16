@@ -7,7 +7,9 @@
       <style> body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; padding:1em; } </style>
     </head>
     <body>
-    <strong>Contact</strong>support@simp3D.com<p></p>
+ 
+    <strong>We simplify the process of 3D gaming development</strong>
+    <strong>Customer Service</strong><p>service@simp3d.com</p>
 
     <strong>Privacy Policy</strong> <p>
                   Chun PU built the Blind Me 3D app as
